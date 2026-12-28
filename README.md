@@ -1,6 +1,6 @@
 <div align="center">
 
-# Postgraduate Portal
+# postgraduate portal
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -45,5 +45,5 @@ Postgraduate-Portal/
 2. Open `index.html` directly in your browser or serve the folder using a local static/web server such as VS Code Live Server or Laragon.
 
 ## Author
-
+git
 Developed by **Muhammad Syukron** ([GitHub: SyukronJR](https://github.com/SyukronJR) · [Portfolio](https://sykrnnn-dev.vercel.app/)).
