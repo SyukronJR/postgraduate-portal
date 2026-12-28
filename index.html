@@ -1,752 +1,1228 @@
-<html>
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sekolah Pascasarjana - ITB Ahmad Dahlan Jakarta</title>
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!---font awesome--->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!---font poppins--->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;500;600;700&display=swap"
-        rel="stylesheet">
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-    <!------link animate css----->
+    <!-- Font Awesome 6 (Cukup satu versi saja biar ringan) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- AOS Animation CSS -->
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
-    <!--favicon-->
-    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
-
-    <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
-
-
-
-    <!------link css------>
-    <link rel="stylesheet" href="./css/style.css">
-    <title>Pascasarjana ITB Ahmad Dahlan</title>
-    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-</head>
-
-<body>
-    <header>
-        <div class="navbar">
-            <div class="container-nav">
-                <div class="box-nav">
-                    <div class="logo">
-                        <a href="index.html"><img src="./img/sekolah pasca sarjana.png"></a>
-                    </div>
-                    <ul class="menu">
-                        <li>
-                            <a href="index.html">Beranda</a>
-                        </li>
-                        <li class="drop-active">
-                            <a href="">Tentang SPS <i class="fa-solid fa-caret-down"></i></a>
-                            <ul class="dropdown">
-                                <li><a href="visi-misi.html">Visi, Misi, Tujuan, dan Strategi SPs</a></li>
-                                <li><a href="profil.html">Profil Lulusan SPs ITB AD</a></li>
-                                <li><a href="struktur.html">Struktur Organisasi SPs</a></li>
-                            </ul>
-                        </li>
-                        <li>
-                            <a href="akademik.html">Program Pendidikan</a>
-                        </li>
-                        <li>
-                            <a href="penelitian.html">Penelitian</a>
-                        </li>
-                        <li>
-                            <a href="dokumen.html">Dokumen</a>
-                        </li>
-                        <li>
-                            <a href="kontak-kami.html">Kontak Kami</a>
-                        </li>
-                    </ul>
-                    <i class="fa-solid fa-bars menu-bar"></i>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <div class="carousel">
-        <div class="list">
-
-            <div class="item" style="background-image: url(./img/1.jpg);">
-                <div class="content">
-                    <div class="title">Magister</div>
-                    <div class="name">Keuangan Syariah</div>
-                    <div class="des" align="justify">Dunia keuangan saat ini berkembang dengan pesatnya, khususnya
-                        lembaga keuangan bank
-                        dan non- bank, misalnya, bank syariah, asuransi syariah, dan pasar modal syariah. Kondisi
-                        demikian membuka kesempatan yang semakin luas serta posisi-posisi baru di beberapa lembaga
-                        keuangan syariah.</div>
-                    <div class="btn">
-                        <a href="https://admission.itb-ad.ac.id/">
-                            <button>Pendaftaran</button>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="item" style="background-image: url(./img/banner.jpg);">
-
-                <div class="content">
-                    <div class="title">Magister</div>
-                    <div class="name">Keuangan Syariah</div>
-                    <div class="des" align="justify">Realitas di lapangan memperlihatkan sebagian besar dari pegawai
-                        lembaga keuangan
-                        bank dan non- bank memiliki sumber daya rata-rata lulusan D.3 dan S.1 yang berasal dari berbagai
-                        disiplin ilmu, terutama disiplin ilmu ekonomi konvensional. </div>
-                    <div class="btn">
-                        <a href="https://admission.itb-ad.ac.id/">
-                            <button>Pendaftaran</button>
-                        </a>
-
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="item" style="background-image: url(./img/banner1.jpg);">
-
-                <div class="content">
-                    <div class="title">Magister</div>
-                    <div class="name">Keuangan Syariah</div>
-                    <div class="des" align="justify"> Sementara pegawai yang berasal dari disiplin ilmu keuangan
-                        syariah, asuransi dan
-                        pasar modal syariah sangat jarang ditemukan. Selain itu, target pencapaian market share 5 persen
-                        perbankan syariah membutuhkan hampir 40.000 SDM Keuangan Syariah untuk pembentukan Bank Umum
-                        Syariah maupun Unit Usaha Syariah.</div>
-                    <div class="btn">
-                        <a href="https://admission.itb-ad.ac.id/">
-                            <button>Pendaftaran</button>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="item" style="background-image: url(./img/12.jpg);">
-
-                <div class="content">
-                    <div class="title">Magister</div>
-                    <div class="name">Keuangan Syariah</div>
-                    <div class="des">Selain realitas pasar seper_ yang dideskripsikan itu, pemerintah juga memiliki
-                        political will untuk terus membangun dan mendorong perkembangan keuangan syariah. Undang-undang
-                        Bank Indonesia secara eksplisit menjelaskan tentang upaya untuk mendorong bank syariah. </div>
-                    <div class="btn">
-                        <a href="https://admission.itb-ad.ac.id/">
-                            <button>Pendaftaran</button>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="item" style="background-image: url(./img/wisuda.jpg);">
-
-                <div class="content">
-                    <div class="title">Magister</div>
-                    <div class="name">Keuangan Syariah</div>
-                    <div class="des">Peluang inilah yang menjadi dasar pemikiran bagi ITB Ahmad Dahlan Jakarta untuk
-                        membuka Program Magister Keuangan Syariah dengan konsentrasi Perbankan Syariah, Pasar Modal/Uang
-                        Syariah, dan Asuransi Syariah.</div>
-                    <div class="btn">
-                        <a href="https://admission.itb-ad.ac.id/">
-                            <button>Pendaftaran</button>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-
-        <!--next prev button-->
-        <div class="arrows">
-            <button class="prev">
-                < </button>
-                    <button class="next">></button>
-        </div>
-    </div>
-
-    <section id="sekilas-info">
-        <div class="container">
-            <div class="box-info" data-aos="zoom-in" data-aos-duration="1000">
-                <div class="pict">
-                    <img src="./img/1.jpg" alt="" style="width: 600px; height: 500px;" data-aos="flip-up"
-                        data-aos-duration="2000" data-aos-delay="400">
-                </div>
-                <div class="info-text">
-                    <h3 data-aos="fade-down" data-aos-duration="2000" data-aos-delay="200">Pendidikan</h3>
-                    <p data-aos="fade-left" data-aos-duration="2000" data-aos-delay="600">Program pendidikan Sekolah
-                        Pascasarjana Institut Teknologi dan Bisnis Ahmad Dahlan memiliki 1
-                        (satu) program studi yakni
-                        Magister Keuangan Syariah. Program studi Magister Keuangan Syariah telah terakreditasi B
-                        dari BAN-PT.
-                    </p>
-                    <img src="./img/wisuda.jpg" alt="" style="width: 420px; height: 180px;" data-aos="fade-down"
-                        data-aos-duration="2000" data-aos-delay="1000">
-
-                    <a href="akademik.html">
-                        <button data-aos="fade-up" data-aos-duration="1000" data-aos-delay="800">Selengkapnya</button>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="akreditasi">
-        <div class="container-akre">
-            <h2 class="h2 section-title underline" style="margin-top: -20px;" data-aos="zoom-in"
-                data-aos-duration="1500">Akreditasi Kami</h2>
-            <div class="sertif-akre" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="400">
-                <a href="./rps/SERTIFIKAT-AKREDITASI-ITBAD_S2.pdf">
-                    <img src="./img/akreditasi-B.png" class="sertif-img" alt=""
-                        style="justify-content: center; margin: 0 auto;" data-aos="zoom-in" data-aos-duration="2000"
-                        data-aos-delay="800">
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Servis star -->
-    <section class="section service" id="services">
-        <div class="container">
-
-            <h2 class="h2 section-title underline" data-aos="zoom-in" data-aos-duration="1500">S2 Keuangan Syariah</h2>
-
-            <ul class="service-list">
-                <li data-aos="flip-left" data-aos-duration="2000" data-aos-delay="">
-                    <div class="service-card">
-                        <div class="card-icon">
-                            <!-- <ion-icon name="telescope-outline"></ion-icon> -->
-                            <i class="fa fa-3x fa-graduation-cap"></i>
-                        </div>
-                        <h3 class="h3 title">GELAR AKADEMIK</h3>
-                        <p class="text">
-                            Lulusan S2 Keuangan Syariah ITB Ahmad Dahlan Jakarta Dapat Menyandang Gelar M.Si (Magister
-                            Sains)
-                            <br>
-                            <br>
-                        </p>
-                        <!-- <button class="card-btn" aria-label="Show More">
-                            <ion-icon >Dowload</ion-icon>
-                        </button> -->
-                    </div>
-                </li>
-
-                <li data-aos="flip-left" data-aos-duration="2000" data-aos-delay="400">
-                    <div class="service-card">
-
-                        <div class="card-icon">
-                            <i class="fa fa-3x fa-book-open"></i>
-                        </div>
-
-                        <h3 class="h3 title">KONSENTRASASI</h3>
-
-                        <p class="text">
-                            Perbankan Syariah, Manajemen
-                            ZISWAF, Pasar Modal Syariah, Asuransi Syariah
-                            <br>
-                            <br>
-                            <br>
-                        </p>
-
-                        <!-- <button class="card-btn" aria-label="Show More">
-                            <ion-icon name="chevron-forward-outline"></ion-icon>
-                        </button> -->
-
-                    </div>
-                </li>
-
-                <li data-aos="flip-left" data-aos-duration="2000" data-aos-delay="800">
-                    <div class="service-card">
-
-                        <div class="card-icon">
-                            <!-- <ion-icon name="globe-outline"></ion-icon> -->
-                            <ion-icon name="cash-outline"></ion-icon>
-                        </div>
-
-                        <h3 class="h3 title">BIAYA PENDIDIKAN</h3>
-
-                        <p class="text">
-                            Biaya Studi Program Magister Keuangan Syariah Rp. 1.475.000/Bulan
-                            <br>
-                            <br>
-                            <br>
-                        </p>
-                    </div>
-                </li>
-
-            </ul>
-
-        </div>
-    </section>
-    <!-- servis end -->
-
-    <h3 class="h3 section-title underline" style="margin-top: 60px;" data-aos="fade-down" data-aos-duration="2000">Dosen
-        Kami</h3>
-    <section id="rps">
-        <div class="wrapper">
-            <i id="left" class="fa-solid fa-angle-left"></i>
-            <ul class="carou">
-                <li class="card-rps" style="background: #d63331;" data-aos="flip-down" data-aos-duration="2000"
-                    data-aos-delay="">
-                    <div class="img-dosen"><img src="./DOSEN/1 (56).JPG" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Yayat Sujatna, SE., M.Si </h2>
-                </li>
-
-                <li class="card-rps" style="background: #d63331;" data-aos="flip-down" data-aos-duration="2000"
-                    data-aos-delay="600">
-                    <div class="img-dosen"><img src="./DOSEN/AMRIZAL.jpg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Amrizal, SE., MM., Ph.D</h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;" data-aos="flip-down" data-aos-duration="2000"
-                    data-aos-delay="1200">
-                    <div class="img-dosen"><img src="./DOSEN/ANDI BUCHARI.jpg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Andi Buchari </h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;" data-aos="flip-down" data-aos-duration="2000"
-                    data-aos-delay="1800">
-                    <div class="img-dosen"><img src="./DOSEN/Andre-Mirza_new.jpg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Andre Mirza Hartawan, S.T, M.B.A</h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;">
-                    <div class="img-dosen"><img src="./DOSEN/ARIEF SAFARI.jpg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Arief Safari, M.B.A</h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;">
-                    <div class="img-dosen"><img src="./DOSEN/Arif Budimanta Jas.jpg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Arif Budimanta, S.P, M.Ling</h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;">
-                    <div class="img-dosen"><img src="./DOSEN/DAHNIL ANZAR.jpeg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Dahnil Anzar Simanjuntak </h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;">
-                    <div class="img-dosen"><img src="./DOSEN/DIREKTUR  PASCA.jpeg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Mukhaer Pakkanna, S.E., M.M</h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;">
-                    <div class="img-dosen"><img src="./DOSEN/Gusti-Widana.png" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. I Gusti Ngurah Oka Widana, SE., MM</h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;">
-                    <div class="img-dosen"><img src="./DOSEN/JAFRIL KHALIL.jpg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Jafril Khalil, S.Sy., M.C.L., Ph.D</h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;">
-                    <div class="img-dosen"><img src="./DOSEN/PITRI YANDRI.jpg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Pitri Yandri, SE., M.Si</h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;">
-                    <div class="img-dosen"><img src="./DOSEN/Saiful Anwar.jpg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Eng. Saiful Anwar, SE., Ak.CA., M.Si </h2>
-
-                </li>
-
-                <li class="card-rps" style="background: #d63331;">
-                    <div class="img-dosen"><img src="./DOSEN/pak sarli.jpg" alt="img" draggable="false"></div>
-                    <h2 style="color: #ffffff;">Dr. Sarli Amri, M.Ag.</h2>
-                </li>
-            </ul>
-            <i id="right" class="fa-solid fa-angle-right"></i>
-        </div>
-    </section>
-
-    <!-- 
-        - #BLOG
-      -->
-
-    <section class="section blog" id="blog" style="margin-top: -150px;">
-        <div class="container">
-            <h2 class="h2 section-title underline" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="">Berita
-                Terkini</h2>
-            <ul class="blog-list">
-                <li data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="">
-                    <div class="blog-card">
-                        <figure class="banner">
-                            <a href="#">
-                                <img src="img/sample.jpeg" width="750" height="350" loading="lazy"
-                                    alt="Vestibulum massa arcu, consectetu pellentesque scelerisque." class="img-cover">
-                            </a>
-                        </figure>
-                        <div class="content">
-                            <h4>
-                                <a href="#">
-                                    Vestibulum massa arcu, consectetu pellentesque scelerisque.
-                                </a>
-                            </h4>
-                            <p class="text">
-                                Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa et, consequat laoreet
-                                erat nam ac
-                                imperdiet.
-                            </p>
-                            <div class="meta">
-
-                                <div class="publish-date">
-                                    <ion-icon name="time-outline"></ion-icon>
-
-                                    <time datetime="2022-03-07">7 March, 2022</time>
-                                </div>
-
-                                <button class="comment" aria-label="Comment">
-                                    <ion-icon name="chatbubble-outline"></ion-icon>
-
-                                    <data value="15">15</data>
-                                </button>
-
-                                <button class="share" aria-label="Share">
-                                    <ion-icon name="share-social-outline"></ion-icon>
-                                </button>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-                </li>
-
-                <li data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="400">
-                    <div class="blog-card">
-
-                        <figure class="banner">
-                            <a href="#">
-                                <img src="img/sample.jpeg" width="750" height="350" loading="lazy"
-                                    alt="Quisque egestas iaculis felis eget placerat ut pulvinar mi." class="img-cover">
-                            </a>
-                        </figure>
-
-                        <div class="content">
-
-                            <h4>
-                                <a href="#">
-                                    Quisque egestas iaculis felis eget placerat ut pulvinar mi.
-                                </a>
-                            </h4>
-
-                            <p class="text">
-                                Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa et, consequat laoreet
-                                erat nam ac
-                                imperdiet.
-                            </p>
-
-                            <div class="meta">
-
-                                <div class="publish-date">
-                                    <ion-icon name="time-outline"></ion-icon>
-
-                                    <time datetime="2022-03-07">7 March, 2022</time>
-                                </div>
-
-                                <button class="comment" aria-label="Comment">
-                                    <ion-icon name="chatbubble-outline"></ion-icon>
-
-                                    <data value="15">15</data>
-                                </button>
-
-                                <button class="share" aria-label="Share">
-                                    <ion-icon name="share-social-outline"></ion-icon>
-                                </button>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-                </li>
-
-                <li data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="800">
-                    <div class="blog-card">
-
-                        <figure class="banner">
-                            <a href="#">
-                                <img src="img/sample.jpeg" width="750" height="350" loading="lazy"
-                                    alt="Fusce sem ligula, imperdiet sed nisi sit amet, euismod posuere."
-                                    class="img-cover">
-                            </a>
-                        </figure>
-
-                        <div class="content">
-
-                            <h4>
-                                <a href="#">
-                                    Fusce sem ligula, imperdiet sed nisi sit amet, euismod posuere.
-                                </a>
-                            </h4>
-
-                            <p class="text">
-                                Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa et, consequat laoreet
-                                erat nam ac
-                                imperdiet.
-                            </p>
-
-                            <div class="meta">
-
-                                <div class="publish-date">
-                                    <ion-icon name="time-outline"></ion-icon>
-
-                                    <time datetime="2022-03-07">7 March, 2022</time>
-                                </div>
-
-                                <button class="comment" aria-label="Comment">
-                                    <ion-icon name="chatbubble-outline"></ion-icon>
-
-                                    <data value="15">15</data>
-                                </button>
-
-                                <button class="share" aria-label="Share">
-                                    <ion-icon name="share-social-outline"></ion-icon>
-                                </button>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-                </li>
-
-                <li data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="1200">
-                    <div class="blog-card">
-
-                        <figure class="banner">
-                            <a href="#">
-                                <img src="img/sample.jpeg" width="750" height="350" loading="lazy"
-                                    alt="Donec feugiat mollis nisi in dignissim. Morbi sollicitudin quis."
-                                    class="img-cover">
-                            </a>
-                        </figure>
-
-                        <div class="content">
-
-                            <h4>
-                                <a href="#">
-                                    Donec feugiat mollis nisi in dignissim. Morbi sollicitudin quis.
-                                </a>
-                            </h4>
-
-                            <p class="text">
-                                Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa et, consequat laoreet
-                                erat nam ac
-                                imperdiet.
-                            </p>
-
-                            <div class="meta">
-
-                                <div class="publish-date">
-                                    <ion-icon name="time-outline"></ion-icon>
-
-                                    <time datetime="2022-03-07">7 March, 2022</time>
-                                </div>
-
-                                <button class="comment" aria-label="Comment">
-                                    <ion-icon name="chatbubble-outline"></ion-icon>
-
-                                    <data value="15">15</data>
-                                </button>
-
-                                <button class="share" aria-label="Share">
-                                    <ion-icon name="share-social-outline"></ion-icon>
-                                </button>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-                </li>
-
-            </ul>
-
-        </div>
-    </section>
-
-    <!-- 
-    - #FOOTER
-  -->
-
-    <footer class="footer">
-        <div class="footer-top section">
-            <div class="container">
-
-                <div class="footer-brand">
-                    <a href="#">
-                        <img src="./img/logo-2.png" alt="" data-aos="fade-down" data-aos-duration="2000"
-                            class="logo-footer" style="width: 150px; height:150px; margin-top: 10px;">
-                    </a>
-                    <p data-aos="fade-right" data-aos-duration="2000">
-                        "Kampus Cerdas, kawah candradimuka membangun jiwa-jiwa socio technopreneur"
-                    </p>
-                    <ul class="social-list">
-
-                        <li>
-                            <a href="#" class="social-link">
-                                <ion-icon name="logo-facebook"></ion-icon>
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="#" class="social-link">
-                                <ion-icon name="logo-instagram"></ion-icon>
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="#" class="social-link">
-                                <ion-icon name="logo-twitter"></ion-icon>
-                            </a>
-                        </li>
-
-                    </ul>
-
-                </div>
-
-                <ul class="footer-list">
-
-                </ul>
-
-                <ul class="footer-list">
-
-                    <li>
-                        <p class="footer-list-title">Tautan kami</p>
-                    </li>
-
-                    <li>
-                        <a href="https://www.itb-ad.ac.id/" class="footer-link">ITB AD</a>
-                    </li>
-
-                    <li>
-                        <a href="https://student.itb-ad.ac.id/" class="footer-link">Siakad ITB AD</a>
-                    </li>
-
-                    <li>
-                        <a href="https://perpustakaan.itb-ad.ac.id/" class="footer-link">Perpustakaan</a>
-                    </li>
-
-                    <li>
-                        <a href="https://lp3m.itb-ad.ac.id/" class="footer-link">LP3M</a>
-                    </li>
-
-                    <li>
-                        <a href="https://ched.itb-ad.ac.id/" class="footer-link">CHED ITB AD</a>
-                    </li>
-                    <li>
-                        <a href="https://kemahasiswaan.itb-ad.ac.id/" class="footer-link">Kemahasiswaan</a>
-                    </li>
-
-                </ul>
-
-
-                <ul class="footer-list">
-
-                </ul>
-
-                <ul class="footer-list">
-
-                    <li>
-                        <p class="footer-list-title">Kontak kami</p>
-                    </li>
-
-                    <li class="footer-item">
-
-                        <div class="footer-item-icon">
-                            <ion-icon name="call"></ion-icon>
-                        </div>
-
-                        <div>
-                            <a href="" class="footer-item-link">0858-9119-5646</a>
-                        </div>
-
-                    </li>
-
-                    <li class="footer-item">
-
-                        <div class="footer-item-icon">
-                            <ion-icon name="mail"></ion-icon>
-                        </div>
-
-                        <div>
-                            <a href="" class="footer-item-link">pmb.itbad@gmail.com</a>
-
-                        </div>
-
-                    </li>
-
-                    <li class="footer-item">
-
-                        <div class="footer-item-icon">
-                            <ion-icon name="location"></ion-icon>
-                        </div>
-
-                        <address class="footer-item-link">
-                            Jl. Ir. H. Juanda No. 77, Cirendeu, Ciputat Timur, Tangerang Selatan, Banten, 15419
-                        </address>
-
-                    </li>
-
-                </ul>
-
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <p class="copyright">
-                &copy; 2024 <a href="#" class="copyright-link">ITB Ahmad Dahlan</a>. All Right Reserved
-            </p>
-        </div>
-
-    </footer>
-
-    <!-- 
-    - #GO TO TOP
-  -->
-
-    <a href="#top" class="go-top  active" aria-label="Go To Top" data-go-top>
-        <ion-icon name="arrow-up-outline"></ion-icon>
-    </a>
-
-    <!------script js------>
-    <script src="./js/main.js"></script>
-    <script src="./js/akademik.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- Tailwind CSS CDN untuk layout modern & responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
-        AOS.init();
-
-        $(".more-text").on('click', function () {
-            $(this).parent().toggleClass("showText");
-        });
-
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              poppins: ["Poppins", "sans-serif"],
+            },
+            colors: {
+              brand: {
+                DEFAULT: "#B91C1C", // Merah modern ITB AD
+                dark: "#7F1D1D", // Maroon gelap
+                light: "#FEF2F2",
+              },
+            },
+          },
+        },
+      };
     </script>
 
-    <!-- 
-    - ionicon link
-  -->
-    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        overflow-x: hidden;
+      }
 
-</body>
+      /* Sembunyikan scrollbar di slider dosen */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
 
+      /* Smooth Hero Transition (GPU Accelerated) */
+      .hero-slide {
+        transition: opacity 0.7s ease-in-out;
+        will-change: opacity;
+      }
+
+      /* Pastikan animasi AOS tidak bikin lag */
+      [data-aos] {
+        will-change: transform, opacity;
+      }
+    </style>
+  </head>
+
+  <body class="bg-slate-50 text-slate-800 antialiased">
+    <!-- ================= NAVBAR ================= -->
+    <header
+      id="navbar"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-md shadow-sm"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-3 shrink-0">
+            <img
+              src="./img/sekolah pasca sarjana.png"
+              alt="Logo Pascasarjana ITB AD"
+              class="h-12 w-auto object-contain"
+            />
+          </a>
+
+          <!-- Desktop Menu -->
+          <nav
+            class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-700"
+          >
+            <a href="index.html" class="text-brand font-semibold">Beranda</a>
+
+            <!-- Dropdown Tentang SPS -->
+            <div class="relative group">
+              <button
+                class="flex items-center gap-1.5 hover:text-brand transition-colors py-2"
+              >
+                <span>Tentang SPS</span>
+                <i
+                  class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"
+                ></i>
+              </button>
+              <div
+                class="absolute left-0 top-full w-64 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200"
+              >
+                <div
+                  class="bg-white rounded-xl shadow-xl border border-slate-100 py-2 overflow-hidden"
+                >
+                  <a
+                    href="visi-misi.html"
+                    class="block px-4 py-2.5 text-sm text-slate-700 hover:bg-brand-light hover:text-brand transition-colors"
+                    >Visi, Misi, Tujuan, dan Strategi</a
+                  >
+                  <a
+                    href="profil.html"
+                    class="block px-4 py-2.5 text-sm text-slate-700 hover:bg-brand-light hover:text-brand transition-colors"
+                    >Profil Lulusan SPs ITB AD</a
+                  >
+                  <a
+                    href="struktur.html"
+                    class="block px-4 py-2.5 text-sm text-slate-700 hover:bg-brand-light hover:text-brand transition-colors"
+                    >Struktur Organisasi SPs</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <a href="akademik.html" class="hover:text-brand transition-colors"
+              >Program Pendidikan</a
+            >
+            <a href="penelitian.html" class="hover:text-brand transition-colors"
+              >Penelitian</a
+            >
+            <a href="dokumen.html" class="hover:text-brand transition-colors"
+              >Dokumen</a
+            >
+            <a
+              href="kontak-kami.html"
+              class="hover:text-brand transition-colors"
+              >Kontak Kami</a
+            >
+          </nav>
+
+          <!-- CTA Button Desktop -->
+          <div class="hidden lg:block">
+            <a
+              href="https://admission.itb-ad.ac.id/"
+              target="_blank"
+              class="inline-flex items-center gap-2 bg-brand hover:bg-brand-dark text-white text-sm font-medium px-5 py-2.5 rounded-full transition-colors shadow-sm"
+            >
+              <span>Pendaftaran</span>
+            </a>
+          </div>
+
+          <!-- Mobile Hamburger -->
+          <button
+            id="mobile-menu-btn"
+            aria-label="Toggle Menu"
+            class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors"
+          >
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Dropdown -->
+      <div
+        id="mobile-menu"
+        class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-4 shadow-lg"
+      >
+        <div class="flex flex-col space-y-2 text-sm font-medium">
+          <a
+            href="index.html"
+            class="px-3 py-2 rounded-lg bg-brand-light text-brand"
+            >Beranda</a
+          >
+          <div class="px-3 py-1">
+            <p
+              class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1"
+            >
+              Tentang SPS
+            </p>
+            <div
+              class="flex flex-col pl-3 space-y-1 border-l-2 border-slate-100"
+            >
+              <a
+                href="visi-misi.html"
+                class="py-1.5 text-slate-600 hover:text-brand"
+                >Visi, Misi, Tujuan, dan Strategi</a
+              >
+              <a
+                href="profil.html"
+                class="py-1.5 text-slate-600 hover:text-brand"
+                >Profil Lulusan SPs ITB AD</a
+              >
+              <a
+                href="struktur.html"
+                class="py-1.5 text-slate-600 hover:text-brand"
+                >Struktur Organisasi SPs</a
+              >
+            </div>
+          </div>
+          <a
+            href="akademik.html"
+            class="px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50"
+            >Program Pendidikan</a
+          >
+          <a
+            href="penelitian.html"
+            class="px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50"
+            >Penelitian</a
+          >
+          <a
+            href="dokumen.html"
+            class="px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50"
+            >Dokumen</a
+          >
+          <a
+            href="kontak-kami.html"
+            class="px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50"
+            >Kontak Kami</a
+          >
+          <a
+            href="https://admission.itb-ad.ac.id/"
+            target="_blank"
+            class="mt-2 text-center bg-brand text-white py-2.5 rounded-full font-medium"
+            >Pendaftaran PMB</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= HERO CAROUSEL ================= -->
+    <section
+      class="relative w-full min-h-[90vh] mt-20 flex items-center overflow-hidden bg-slate-900"
+    >
+      <!-- Slides Container -->
+      <div id="hero-slides" class="absolute inset-0 w-full h-full">
+        <!-- Slide 1 -->
+        <div
+          class="hero-slide absolute inset-0 bg-cover bg-center opacity-100"
+          style="background-image: url(&quot;./img/1.jpg&quot;)"
+          data-desc="Dunia keuangan saat ini berkembang dengan pesatnya, khususnya lembaga keuangan bank dan non-bank, seperti bank syariah, asuransi syariah, dan pasar modal syariah. Kondisi ini membuka kesempatan luas di industri keuangan syariah."
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-slate-950/30"
+          ></div>
+        </div>
+        <!-- Slide 2 -->
+        <div
+          class="hero-slide absolute inset-0 bg-cover bg-center opacity-0"
+          style="background-image: url(&quot;./img/banner.jpg&quot;)"
+          data-desc="Realitas di lapangan memperlihatkan sebagian besar pegawai lembaga keuangan bank dan non-bank merupakan lulusan D3 dan S1 dari berbagai disiplin ilmu, terutama ekonomi konvensional."
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-slate-950/30"
+          ></div>
+        </div>
+        <!-- Slide 3 -->
+        <div
+          class="hero-slide absolute inset-0 bg-cover bg-center opacity-0"
+          style="background-image: url(&quot;./img/banner1.jpg&quot;)"
+          data-desc="Sementara SDM dari disiplin ilmu keuangan syariah, asuransi, dan pasar modal syariah masih sangat terbatas. Target pangsa pasar perbankan syariah membutuhkan hampir 40.000 SDM Keuangan Syariah."
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-slate-950/30"
+          ></div>
+        </div>
+        <!-- Slide 4 -->
+        <div
+          class="hero-slide absolute inset-0 bg-cover bg-center opacity-0"
+          style="background-image: url(&quot;./img/12.jpg&quot;)"
+          data-desc="Selain realitas pasar seperti yang dideskripsikan, pemerintah juga memiliki political will untuk terus membangun dan mendorong perkembangan keuangan syariah melalui regulasi Bank Indonesia."
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-slate-950/30"
+          ></div>
+        </div>
+        <!-- Slide 5 -->
+        <div
+          class="hero-slide absolute inset-0 bg-cover bg-center opacity-0"
+          style="background-image: url(&quot;./img/wisuda.jpg&quot;)"
+          data-desc="Peluang inilah yang menjadi dasar pemikiran bagi ITB Ahmad Dahlan Jakarta membuka Program Magister Keuangan Syariah dengan konsentrasi Perbankan, Pasar Modal/Uang, dan Asuransi Syariah."
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-slate-950/30"
+          ></div>
+        </div>
+      </div>
+
+      <!-- Hero Content -->
+      <div
+        class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20"
+      >
+        <div class="max-w-2xl">
+          <h1
+            class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6"
+          >
+            Magister <span class="text-red-400">Keuangan Syariah</span>
+          </h1>
+          <p
+            id="hero-desc"
+            class="text-slate-200 text-base sm:text-lg leading-relaxed mb-8 transition-opacity duration-300"
+          >
+            Dunia keuangan saat ini berkembang dengan pesatnya, khususnya
+            lembaga keuangan bank dan non-bank, seperti bank syariah, asuransi
+            syariah, dan pasar modal syariah. Kondisi ini membuka kesempatan
+            luas di industri keuangan syariah.
+          </p>
+          <div class="flex flex-wrap items-center gap-4">
+            <a
+              href="https://admission.itb-ad.ac.id/"
+              target="_blank"
+              class="inline-flex items-center gap-2 bg-brand hover:bg-red-600 text-white font-medium px-7 py-3.5 rounded-full transition-all shadow-lg shadow-brand/30"
+            >
+              <span>Daftar Sekarang</span>
+            </a>
+            <a
+              href="akademik.html"
+              class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/25 text-white font-medium px-7 py-3.5 rounded-full transition-all"
+            >
+              <span>Lihat Program</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Controls -->
+      <div
+        class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex items-center gap-3"
+      >
+        <button
+          id="hero-prev"
+          aria-label="Slide sebelumnya"
+          class="w-10 h-10 rounded-full bg-white/15 hover:bg-brand text-white backdrop-blur-sm flex items-center justify-center transition-colors"
+        >
+          <i class="fa-solid fa-chevron-left text-sm"></i>
+        </button>
+        <div id="hero-dots" class="flex items-center gap-2"></div>
+        <button
+          id="hero-next"
+          aria-label="Slide berikutnya"
+          class="w-10 h-10 rounded-full bg-white/15 hover:bg-brand text-white backdrop-blur-sm flex items-center justify-center transition-colors"
+        >
+          <i class="fa-solid fa-chevron-right text-sm"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= SEKILAS INFO / PENDIDIKAN ================= -->
+    <section id="sekilas-info" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center bg-gradient-to-br from-brand to-brand-dark rounded-3xl p-6 sm:p-10 lg:p-12 shadow-xl text-white overflow-hidden"
+          data-aos="fade-up"
+          data-aos-duration="600"
+        >
+          <!-- Left Image -->
+          <div class="lg:col-span-6">
+            <img
+              src="./img/1.jpg"
+              alt="Gedung ITB Ahmad Dahlan"
+              loading="lazy"
+              class="w-full h-72 sm:h-96 object-cover rounded-2xl shadow-lg"
+            />
+          </div>
+          <!-- Right Text -->
+          <div class="lg:col-span-6 flex flex-col justify-center">
+            <span
+              class="text-red-200 text-xs font-semibold tracking-widest uppercase mb-2"
+              >Sekilas Info</span
+            >
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4">Pendidikan</h2>
+            <p class="text-red-50/90 leading-relaxed mb-6">
+              Program pendidikan Sekolah Pascasarjana Institut Teknologi dan
+              Bisnis Ahmad Dahlan memiliki 1 (satu) program studi yakni
+              <strong>Magister Keuangan Syariah</strong>. Program studi ini
+              telah <strong>terakreditasi B dari BAN-PT</strong>.
+            </p>
+            <img
+              src="./img/wisuda.jpg"
+              alt="Wisuda Pascasarjana"
+              loading="lazy"
+              class="w-full h-44 object-cover rounded-xl mb-6 border border-white/15"
+            />
+            <div>
+              <a
+                href="akademik.html"
+                class="inline-flex items-center gap-2 bg-white text-brand hover:bg-red-50 font-semibold px-6 py-3 rounded-full transition-colors shadow-md"
+              >
+                <span>Selengkapnya</span>
+                <i class="fa-solid fa-arrow-right text-sm"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AKREDITASI ================= -->
+    <section id="akreditasi" class="py-16 bg-slate-50">
+      <div
+        class="max-w-4xl mx-auto px-4 sm:px-6 text-center"
+        data-aos="fade-up"
+        data-aos-duration="600"
+      >
+        <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">
+          Akreditasi Kami
+        </h2>
+        <div class="w-20 h-1 bg-brand mx-auto rounded-full mb-8"></div>
+        <a
+          href="./rps/SERTIFIKAT-AKREDITASI-ITBAD_S2.pdf"
+          target="_blank"
+          class="inline-block bg-white p-4 sm:p-6 rounded-2xl shadow-md hover:shadow-xl transition-shadow border border-slate-100"
+        >
+          <img
+            src="./img/akreditasi-B.png"
+            alt="Sertifikat Akreditasi B BAN-PT"
+            loading="lazy"
+            class="max-h-72 w-auto mx-auto rounded-lg"
+          />
+          <p
+            class="mt-4 text-sm text-brand font-medium flex items-center justify-center gap-2"
+          >
+            <i class="fa-solid fa-file-pdf"></i> Lihat Sertifikat Akreditasi
+            (PDF)
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= S2 KEUANGAN SYARIAH ================= -->
+    <section id="services" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="text-center mb-14"
+          data-aos="fade-up"
+          data-aos-duration="600"
+        >
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">
+            S2 Keuangan Syariah
+          </h2>
+          <div class="w-20 h-1 bg-brand mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <div
+            class="bg-slate-50 border border-slate-100 rounded-2xl p-8 text-center hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+            data-aos="fade-up"
+            data-aos-duration="500"
+            data-aos-delay="0"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brand-light text-brand flex items-center justify-center text-2xl"
+            >
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-3">
+              GELAR AKADEMIK
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Lulusan S2 Keuangan Syariah ITB Ahmad Dahlan Jakarta dapat
+              menyandang gelar <strong>M.Si (Magister Sains)</strong>.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-slate-50 border border-slate-100 rounded-2xl p-8 text-center hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+            data-aos="fade-up"
+            data-aos-duration="500"
+            data-aos-delay="100"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brand-light text-brand flex items-center justify-center text-2xl"
+            >
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-3">KONSENTRASI</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Perbankan Syariah, Manajemen ZISWAF, Pasar Modal Syariah, dan
+              Asuransi Syariah.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-slate-50 border border-slate-100 rounded-2xl p-8 text-center hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+            data-aos="fade-up"
+            data-aos-duration="500"
+            data-aos-delay="200"
+          >
+            <div
+              class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brand-light text-brand flex items-center justify-center text-2xl"
+            >
+              <i class="fa-solid fa-wallet"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-3">
+              BIAYA PENDIDIKAN
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Biaya Studi Program Magister Keuangan Syariah
+              <strong>Rp 1.475.000 / Bulan</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DOSEN KAMI ================= -->
+    <section id="rps" class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10"
+        >
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-2">
+              Dosen Kami
+            </h2>
+            <div class="w-20 h-1 bg-brand rounded-full"></div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button
+              id="dosen-prev"
+              aria-label="Geser kiri"
+              class="w-11 h-11 rounded-full bg-white border border-slate-200 hover:bg-brand hover:text-white hover:border-brand text-slate-700 flex items-center justify-center transition-colors shadow-sm"
+            >
+              <i class="fa-solid fa-angle-left"></i>
+            </button>
+            <button
+              id="dosen-next"
+              aria-label="Geser kanan"
+              class="w-11 h-11 rounded-full bg-white border border-slate-200 hover:bg-brand hover:text-white hover:border-brand text-slate-700 flex items-center justify-center transition-colors shadow-sm"
+            >
+              <i class="fa-solid fa-angle-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Horizontal Scroll Container -->
+        <div
+          id="dosen-track"
+          class="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory pb-4"
+        >
+          <!-- Card Dosen -->
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/1 (56).JPG"
+              alt="Dr. Yayat Sujatna, SE., M.Si"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Yayat Sujatna, SE., M.Si
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/AMRIZAL.jpg"
+              alt="Amrizal, SE., MM., Ph.D"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Amrizal, SE., MM., Ph.D
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/ANDI BUCHARI.jpg"
+              alt="Dr. Andi Buchari"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Andi Buchari
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/Andre-Mirza_new.jpg"
+              alt="Dr. Andre Mirza Hartawan, S.T, M.B.A"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Andre Mirza Hartawan, S.T, M.B.A
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/ARIEF SAFARI.jpg"
+              alt="Dr. Arief Safari, M.B.A"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Arief Safari, M.B.A
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/Arif Budimanta Jas.jpg"
+              alt="Dr. Arif Budimanta, S.P, M.Ling"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Arif Budimanta, S.P, M.Ling
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/DAHNIL ANZAR.jpeg"
+              alt="Dr. Dahnil Anzar Simanjuntak"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Dahnil Anzar Simanjuntak
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/DIREKTUR  PASCA.jpeg"
+              alt="Dr. Mukhaer Pakkanna, S.E., M.M"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Mukhaer Pakkanna, S.E., M.M
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/Gusti-Widana.png"
+              alt="Dr. I Gusti Ngurah Oka Widana, SE., MM"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. I Gusti Ngurah Oka Widana, SE., MM
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/JAFRIL KHALIL.jpg"
+              alt="Jafril Khalil, S.Sy., M.C.L., Ph.D"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Jafril Khalil, S.Sy., M.C.L., Ph.D
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/PITRI YANDRI.jpg"
+              alt="Dr. Pitri Yandri, SE., M.Si"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Pitri Yandri, SE., M.Si
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/Saiful Anwar.jpg"
+              alt="Dr. Eng. Saiful Anwar, SE., Ak.CA., M.Si"
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Eng. Saiful Anwar, SE., Ak.CA., M.Si
+              </h3>
+            </div>
+          </div>
+
+          <div
+            class="snap-start shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
+          >
+            <img
+              src="./DOSEN/pak sarli.jpg"
+              alt="Dr. Sarli Amri, M.Ag."
+              loading="lazy"
+              class="w-full h-72 object-cover object-top"
+            />
+            <div
+              class="p-4 text-center bg-brand text-white min-h-[76px] flex items-center justify-center"
+            >
+              <h3 class="text-sm font-semibold leading-snug">
+                Dr. Sarli Amri, M.Ag.
+              </h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BERITA TERKINI ================= -->
+    <section id="blog" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="text-center mb-14"
+          data-aos="fade-up"
+          data-aos-duration="600"
+        >
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">
+            Berita Terkini
+          </h2>
+          <div class="w-20 h-1 bg-brand mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Blog Card 1 -->
+          <article
+            class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col"
+          >
+            <a href="#" class="block overflow-hidden">
+              <img
+                src="img/sample.jpeg"
+                alt="Berita 1"
+                loading="lazy"
+                class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
+              />
+            </a>
+            <div class="p-5 flex flex-col flex-1">
+              <h3
+                class="text-base font-bold text-slate-900 mb-2 line-clamp-2 hover:text-brand transition-colors"
+              >
+                <a href="#"
+                  >Vestibulum massa arcu, consectetu pellentesque
+                  scelerisque.</a
+                >
+              </h3>
+              <p class="text-slate-600 text-sm line-clamp-3 mb-4 flex-1">
+                Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa
+                et, consequat laoreet erat nam ac imperdiet.
+              </p>
+              <div
+                class="flex items-center justify-between pt-3 border-t border-slate-100 text-xs text-slate-500"
+              >
+                <span class="flex items-center gap-1.5"
+                  ><i class="fa-regular fa-clock"></i> 7 Mar, 2022</span
+                >
+                <div class="flex items-center gap-3">
+                  <span class="flex items-center gap-1"
+                    ><i class="fa-regular fa-comment"></i> 15</span
+                  >
+                  <button aria-label="Share" class="hover:text-brand">
+                    <i class="fa-solid fa-share-nodes"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Blog Card 2 -->
+          <article
+            class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col"
+          >
+            <a href="#" class="block overflow-hidden">
+              <img
+                src="img/sample.jpeg"
+                alt="Berita 2"
+                loading="lazy"
+                class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
+              />
+            </a>
+            <div class="p-5 flex flex-col flex-1">
+              <h3
+                class="text-base font-bold text-slate-900 mb-2 line-clamp-2 hover:text-brand transition-colors"
+              >
+                <a href="#"
+                  >Quisque egestas iaculis felis eget placerat ut pulvinar
+                  mi.</a
+                >
+              </h3>
+              <p class="text-slate-600 text-sm line-clamp-3 mb-4 flex-1">
+                Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa
+                et, consequat laoreet erat nam ac imperdiet.
+              </p>
+              <div
+                class="flex items-center justify-between pt-3 border-t border-slate-100 text-xs text-slate-500"
+              >
+                <span class="flex items-center gap-1.5"
+                  ><i class="fa-regular fa-clock"></i> 7 Mar, 2022</span
+                >
+                <div class="flex items-center gap-3">
+                  <span class="flex items-center gap-1"
+                    ><i class="fa-regular fa-comment"></i> 15</span
+                  >
+                  <button aria-label="Share" class="hover:text-brand">
+                    <i class="fa-solid fa-share-nodes"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Blog Card 3 -->
+          <article
+            class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col"
+          >
+            <a href="#" class="block overflow-hidden">
+              <img
+                src="img/sample.jpeg"
+                alt="Berita 3"
+                loading="lazy"
+                class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
+              />
+            </a>
+            <div class="p-5 flex flex-col flex-1">
+              <h3
+                class="text-base font-bold text-slate-900 mb-2 line-clamp-2 hover:text-brand transition-colors"
+              >
+                <a href="#"
+                  >Fusce sem ligula, imperdiet sed nisi sit amet, euismod
+                  posuere.</a
+                >
+              </h3>
+              <p class="text-slate-600 text-sm line-clamp-3 mb-4 flex-1">
+                Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa
+                et, consequat laoreet erat nam ac imperdiet.
+              </p>
+              <div
+                class="flex items-center justify-between pt-3 border-t border-slate-100 text-xs text-slate-500"
+              >
+                <span class="flex items-center gap-1.5"
+                  ><i class="fa-regular fa-clock"></i> 7 Mar, 2022</span
+                >
+                <div class="flex items-center gap-3">
+                  <span class="flex items-center gap-1"
+                    ><i class="fa-regular fa-comment"></i> 15</span
+                  >
+                  <button aria-label="Share" class="hover:text-brand">
+                    <i class="fa-solid fa-share-nodes"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Blog Card 4 -->
+          <article
+            class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col"
+          >
+            <a href="#" class="block overflow-hidden">
+              <img
+                src="img/sample.jpeg"
+                alt="Berita 4"
+                loading="lazy"
+                class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
+              />
+            </a>
+            <div class="p-5 flex flex-col flex-1">
+              <h3
+                class="text-base font-bold text-slate-900 mb-2 line-clamp-2 hover:text-brand transition-colors"
+              >
+                <a href="#"
+                  >Donec feugiat mollis nisi in dignissim. Morbi sollicitudin
+                  quis.</a
+                >
+              </h3>
+              <p class="text-slate-600 text-sm line-clamp-3 mb-4 flex-1">
+                Sed quis sagittis velit. Aliquam velit eros, bibendum ut massa
+                et, consequat laoreet erat nam ac imperdiet.
+              </p>
+              <div
+                class="flex items-center justify-between pt-3 border-t border-slate-100 text-xs text-slate-500"
+              >
+                <span class="flex items-center gap-1.5"
+                  ><i class="fa-regular fa-clock"></i> 7 Mar, 2022</span
+                >
+                <div class="flex items-center gap-3">
+                  <span class="flex items-center gap-1"
+                    ><i class="fa-regular fa-comment"></i> 15</span
+                  >
+                  <button aria-label="Share" class="hover:text-brand">
+                    <i class="fa-solid fa-share-nodes"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-slate-900 text-slate-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <!-- Brand -->
+          <div>
+            <img
+              src="./img/logo.png"
+              alt="Logo ITB Ahmad Dahlan"
+              loading="lazy"
+              class="h-24 w-auto mb-4"
+            />
+            <p class="text-sm text-slate-400 leading-relaxed mb-5 max-w-xs">
+              "Kampus Cerdas, kawah candradimuka membangun jiwa-jiwa socio
+              technopreneur"
+            </p>
+            <div class="flex items-center gap-3">
+              <a
+                href="#"
+                aria-label="Facebook"
+                class="w-9 h-9 rounded-full bg-slate-800 hover:bg-brand text-white flex items-center justify-center transition-colors"
+              >
+                <i class="fa-brands fa-facebook-f text-sm"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="Instagram"
+                class="w-9 h-9 rounded-full bg-slate-800 hover:bg-brand text-white flex items-center justify-center transition-colors"
+              >
+                <i class="fa-brands fa-instagram text-sm"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="Twitter"
+                class="w-9 h-9 rounded-full bg-slate-800 hover:bg-brand text-white flex items-center justify-center transition-colors"
+              >
+                <i class="fa-brands fa-twitter text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Tautan -->
+          <div>
+            <h4 class="text-white font-semibold mb-4">Tautan Kami</h4>
+            <ul class="space-y-2.5 text-sm">
+              <li>
+                <a
+                  href="https://www.itb-ad.ac.id/"
+                  target="_blank"
+                  class="hover:text-white transition-colors"
+                  >ITB AD</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://student.itb-ad.ac.id/"
+                  target="_blank"
+                  class="hover:text-white transition-colors"
+                  >Siakad ITB AD</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://perpustakaan.itb-ad.ac.id/"
+                  target="_blank"
+                  class="hover:text-white transition-colors"
+                  >Perpustakaan</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://lp3m.itb-ad.ac.id/"
+                  target="_blank"
+                  class="hover:text-white transition-colors"
+                  >LP3M</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://ched.itb-ad.ac.id/"
+                  target="_blank"
+                  class="hover:text-white transition-colors"
+                  >CHED ITB AD</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://kemahasiswaan.itb-ad.ac.id/"
+                  target="_blank"
+                  class="hover:text-white transition-colors"
+                  >Kemahasiswaan</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kontak -->
+          <div>
+            <h4 class="text-white font-semibold mb-4">Kontak Kami</h4>
+            <ul class="space-y-3 text-sm">
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-phone text-brand mt-1"></i>
+                <a
+                  href="tel:085891195646"
+                  class="hover:text-white transition-colors"
+                  >0858-9119-5646</a
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-envelope text-brand mt-1"></i>
+                <a
+                  href="mailto:pmb.itbad@gmail.com"
+                  class="hover:text-white transition-colors"
+                  >pmb.itbad@gmail.com</a
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot text-brand mt-1"></i>
+                <address class="not-italic leading-relaxed">
+                  Jl. Ir. H. Juanda No. 77, Cirendeu, Ciputat Timur, Tangerang
+                  Selatan, Banten, 15419
+                </address>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-slate-800 py-5 text-center text-xs text-slate-500"
+      >
+        &copy; 2024
+        <a href="#" class="text-slate-300 hover:text-white">ITB Ahmad Dahlan</a
+        >. All Rights Reserved.
+      </div>
+    </footer>
+
+    <!-- ================= GO TO TOP ================= -->
+    <button
+      id="go-top"
+      aria-label="Kembali ke atas"
+      class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-brand hover:bg-brand-dark text-white shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300"
+    >
+      <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      // 1. AOS ringan & tidak ngeleg (once: true, durasi cepat)
+      AOS.init({
+        once: true,
+        offset: 60,
+        duration: 600,
+        easing: "ease-out-cubic",
+      });
+
+      // 2. Mobile Menu Toggle
+      const mobileBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      mobileBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // 3. Hero Carousel (Vanilla JS, ringan tanpa jQuery)
+      const slides = document.querySelectorAll(".hero-slide");
+      const heroDesc = document.getElementById("hero-desc");
+      const dotsContainer = document.getElementById("hero-dots");
+      let currentSlide = 0;
+      let autoSlideTimer;
+
+      // Buat dots indicator
+      slides.forEach((_, idx) => {
+        const dot = document.createElement("button");
+        dot.setAttribute("aria-label", `Slide ${idx + 1}`);
+        dot.className = `h-2 rounded-full transition-all duration-300 ${idx === 0 ? "w-7 bg-brand" : "w-2 bg-white/50 hover:bg-white"}`;
+        dot.addEventListener("click", () => {
+          goToSlide(idx);
+          resetAutoSlide();
+        });
+        dotsContainer.appendChild(dot);
+      });
+
+      const dots = dotsContainer.querySelectorAll("button");
+
+      function goToSlide(index) {
+        slides[currentSlide].classList.replace("opacity-100", "opacity-0");
+        dots[currentSlide].className =
+          "h-2 w-2 rounded-full bg-white/50 hover:bg-white transition-all duration-300";
+
+        currentSlide = (index + slides.length) % slides.length;
+
+        slides[currentSlide].classList.replace("opacity-0", "opacity-100");
+        dots[currentSlide].className =
+          "h-2 w-7 rounded-full bg-brand transition-all duration-300";
+
+        heroDesc.style.opacity = "0";
+        setTimeout(() => {
+          heroDesc.textContent = slides[currentSlide].dataset.desc;
+          heroDesc.style.opacity = "1";
+        }, 200);
+      }
+
+      function resetAutoSlide() {
+        clearInterval(autoSlideTimer);
+        autoSlideTimer = setInterval(() => goToSlide(currentSlide + 1), 6000);
+      }
+
+      document.getElementById("hero-next").addEventListener("click", () => {
+        goToSlide(currentSlide + 1);
+        resetAutoSlide();
+      });
+      document.getElementById("hero-prev").addEventListener("click", () => {
+        goToSlide(currentSlide - 1);
+        resetAutoSlide();
+      });
+      resetAutoSlide();
+
+      // 4. Dosen Slider
+      const dosenTrack = document.getElementById("dosen-track");
+      document.getElementById("dosen-next").addEventListener("click", () => {
+        dosenTrack.scrollBy({ left: 300, behavior: "smooth" });
+      });
+      document.getElementById("dosen-prev").addEventListener("click", () => {
+        dosenTrack.scrollBy({ left: -300, behavior: "smooth" });
+      });
+
+      // 5. Go To Top Button
+      const goTopBtn = document.getElementById("go-top");
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (window.scrollY > 350) {
+            goTopBtn.classList.remove("opacity-0", "pointer-events-none");
+          } else {
+            goTopBtn.classList.add("opacity-0", "pointer-events-none");
+          }
+        },
+        { passive: true },
+      );
+
+      goTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+  </body>
 </html>
